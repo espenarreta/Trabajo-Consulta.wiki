@@ -7,6 +7,7 @@ El método de Simpson 1/3 es una técnica de integración numérica que aproxima
 ## 2. Código
 
 <img width="1230" height="609" alt="image" src="https://github.com/user-attachments/assets/4c857f37-e354-4a88-a836-72f4208bbbc1" />
+<img width="1227" height="249" alt="image" src="https://github.com/user-attachments/assets/119e24a0-2508-4edd-9219-2306c6517634" />
 <img width="1237" height="615" alt="image" src="https://github.com/user-attachments/assets/db89534d-eff7-45f6-a81a-70b17559cde6" />
 
 ## 3. Resultados
